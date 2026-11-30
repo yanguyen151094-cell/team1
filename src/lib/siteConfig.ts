@@ -16,7 +16,7 @@
 export const SITE_URL = 'https://www.iy88.xyz';
 
 /** Link đích: nơi người dùng được đưa tới sau khi đăng nhập / đăng ký. */
-export const GATE_REDIRECT_URL = 'https://ygol01d08.ola3yg88.sbs/register.html';
+export const GATE_REDIRECT_URL = 'https://ygol01d08gg.ola3yg88.sbs/register.html';
 
 /**
  * Link của nút "Đăng Ký".
