@@ -16,7 +16,7 @@
 export const SITE_URL = 'https://www.iy88.xyz';
 
 /** Link đích: nơi người dùng được đưa tới sau khi đăng nhập / đăng ký. */
-export const GATE_REDIRECT_URL = 'https://www.ola3yg88.sbs/register?affiliateCode=ygol01dqc01gg';
+export const GATE_REDIRECT_URL = 'https://ygol01d08.ola3yg88.sbs/register.html';
 
 /**
  * Link của nút "Đăng Ký".
